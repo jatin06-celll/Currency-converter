@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Currency Converter</h2>
+
+    <!-- Amount Input -->
+    <div class="amount">
+      <input type="number" placeholder="Enter Amount" />
+    </div>
+
+    <!-- Dropdown Section -->
+    <div class="dropdown">
+
+      <!-- FROM Currency -->
+      <div class="from">
+        <img src="https://flagsapi.com/US/flat/64.png" alt="flag">
+        <select name="from"></select>
+      </div>
+
+      <!-- Exchange Arrow -->
+      <div class="exchange-btn">🔄</div>
+
+      <!-- TO Currency -->
+      <div class="to">
+        <img src="https://flagsapi.com/IN/flat/64.png" alt="flag">
+        <select name="to"></select>
+      </div>
+
+    </div>
+
+    <!-- Convert Button -->
+    <form>
+      <button>Convert</button>
+    </form>
+
+    <!-- Output Message -->
+    <div class="msg">Loading....API ki galti hai</div>
+  </div>
+
+  <!-- Compiled TypeScript Output -->
+  <script src="dist/config.js"></script>
+  <script src="dist/codes.js"></script>
+  <script src="dist/app.js"></script>
+
+</body>
+</html>

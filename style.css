@@ -1,0 +1,141 @@
+/* ==== Global Styling ==== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1b1b1b);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ==== Container ==== */
+.container {
+  width: 360px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(40, 40, 40, 0.55);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.65);
+  color: white;
+  animation: slideUp 0.6s ease-out;
+}
+
+/* ==== Headings ==== */
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #fff;
+}
+
+/* ==== Dropdown Section ==== */
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.from, .to {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ==== Flag Images ==== */
+.dropdown img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(255,255,255,0.2);
+}
+
+/* ==== Dropdown ==== */
+.dropdown select {
+  width: 135px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  background: #2a2a2a;      /* DARK */
+  color: #e0e0e0;           /* TEXT */
+  transition: 0.3s;
+}
+
+.dropdown select:hover {
+  transform: scale(1.05);
+  background: #3a3a3a;
+}
+
+/* ==== Exchange Arrow Button ==== */
+.exchange-btn {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(6px);
+  padding: 10px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 10px;
+}
+
+.exchange-btn:hover {
+  transform: rotate(180deg) scale(1.15);
+  background: rgba(255,255,255,0.2);
+}
+
+/* ==== Amount Input ==== */
+.amount input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 16px;
+}
+
+/* ==== Button ==== */
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #4b7aff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 5px;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  background: #3a62d9;
+}
+
+/* ==== Message Box ==== */
+.msg {
+  margin-top: 15px;
+  background: rgba(255,255,255,0.08);
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #00f6d2;
+}
+
+/* ==== Animation ==== */
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
